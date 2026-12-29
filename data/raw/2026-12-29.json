@@ -1,21 +1,600 @@
 [
   {
-    "name": "Rentio",
-    "url": "https://www.rentio.jp/",
-    "title": "Rentio(レンティオ) - カメラ・家電をレンタルや月額サブスクで",
-    "status": 200,
-    "collected_at": "2026-12-29T12:39:51.845583+00:00"
+    "source": "Rentio",
+    "url": "https://www.rentio.jp/t/genre/camp-outdoor",
+    "status": "error",
+    "error": "405 Client Error: Not Allowed for url: https://www.rentio.jp/t/genre/camp-outdoor"
   },
   {
-    "name": "SUUTA",
-    "url": "https://suuta.jp/",
-    "error": "HTTPSConnectionPool(host='suuta.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='suuta.jp', port=443) at 0x7f9e8ffdd400>, 'Connection to suuta.jp timed out. (connect timeout=20)'))"
+    "source": "そらのした",
+    "category": "tent",
+    "title": "テント キャンプテントレンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/1/3/",
+    "matched_keywords": [
+      "テント"
+    ],
+    "price_candidates": [],
+    "period_candidates": [
+      "1泊2日",
+      "2泊3日",
+      "3泊4日",
+      "4泊5日",
+      "5泊6日",
+      "6泊7日",
+      "7泊8日",
+      "8泊9日"
+    ],
+    "status": "success"
   },
   {
-    "name": "Alice.style",
-    "url": "https://www.alice.style/",
-    "title": "アリススタイル｜人気の家電・高級家電をサブスクでレンタル！買うよりも安くてお得、初月無料でお試し！",
-    "status": 200,
-    "collected_at": "2026-12-29T12:40:12.735064+00:00"
+    "source": "そらのした",
+    "category": "sleeping_bag",
+    "title": "寝袋（シュラフ）レンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/2/",
+    "matched_keywords": [
+      "寝袋"
+    ],
+    "price_candidates": [],
+    "period_candidates": [
+      "1泊2日",
+      "2泊3日",
+      "3泊4日",
+      "4泊5日",
+      "5泊6日",
+      "6泊7日",
+      "7泊8日",
+      "8泊9日"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "title": "寝袋（シュラフ） マットレンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/2/4/",
+    "matched_keywords": [
+      "寝袋マット"
+    ],
+    "price_candidates": [],
+    "period_candidates": [
+      "1泊2日",
+      "2泊3日",
+      "3泊4日",
+      "4泊5日",
+      "5泊6日",
+      "6泊7日",
+      "7泊8日",
+      "8泊9日"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_bag",
+    "title": "寝袋（シュラフ） マットレンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/2/4/",
+    "matched_keywords": [
+      "寝袋"
+    ],
+    "price_candidates": [],
+    "period_candidates": [
+      "1泊2日",
+      "2泊3日",
+      "3泊4日",
+      "4泊5日",
+      "5泊6日",
+      "6泊7日",
+      "7泊8日",
+      "8泊9日"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "title": "テント ツーリングテントレンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/1/2/",
+    "matched_keywords": [
+      "テント"
+    ],
+    "price_candidates": [],
+    "period_candidates": [
+      "1泊2日",
+      "2泊3日",
+      "3泊4日",
+      "4泊5日",
+      "5泊6日",
+      "6泊7日",
+      "7泊8日",
+      "8泊9日"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tarp",
+    "title": "テント タープレンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/1/4/",
+    "matched_keywords": [
+      "タープ"
+    ],
+    "price_candidates": [],
+    "period_candidates": [
+      "1泊2日",
+      "2泊3日",
+      "3泊4日",
+      "4泊5日",
+      "5泊6日",
+      "6泊7日",
+      "7泊8日",
+      "8泊9日"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "title": "テント テントマットレンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/1/5/",
+    "matched_keywords": [
+      "テント"
+    ],
+    "price_candidates": [],
+    "period_candidates": [
+      "1泊2日",
+      "2泊3日",
+      "3泊4日",
+      "4泊5日",
+      "5泊6日",
+      "6泊7日",
+      "7泊8日",
+      "8泊9日"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "cot",
+    "title": "寝袋（シュラフ） コットレンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/2/9/",
+    "matched_keywords": [
+      "コット"
+    ],
+    "price_candidates": [],
+    "period_candidates": [
+      "1泊2日",
+      "2泊3日",
+      "3泊4日",
+      "4泊5日",
+      "5泊6日",
+      "6泊7日",
+      "7泊8日",
+      "8泊9日"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "cart",
+    "title": "その他 キャリーカートレンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/5/14/",
+    "matched_keywords": [
+      "キャリーカート"
+    ],
+    "price_candidates": [],
+    "period_candidates": [
+      "1泊2日",
+      "2泊3日",
+      "3泊4日",
+      "4泊5日",
+      "5泊6日",
+      "6泊7日",
+      "7泊8日",
+      "8泊9日"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "chair",
+    "title": "その他 チェア（椅子）レンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/5/15/",
+    "matched_keywords": [
+      "キャンプチェア"
+    ],
+    "price_candidates": [],
+    "period_candidates": [
+      "1泊2日",
+      "2泊3日",
+      "3泊4日",
+      "4泊5日",
+      "5泊6日",
+      "6泊7日",
+      "7泊8日",
+      "8泊9日"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "cooler",
+    "title": "キッチン・テーブル クーラーボックスレンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/4/5/",
+    "matched_keywords": [
+      "クーラーボックス"
+    ],
+    "price_candidates": [],
+    "period_candidates": [
+      "1泊2日",
+      "2泊3日",
+      "3泊4日",
+      "4泊5日",
+      "5泊6日",
+      "6泊7日",
+      "7泊8日",
+      "8泊9日"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "cooking",
+    "title": "キッチン・テーブル ダッチオーブンレンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/4/4/",
+    "matched_keywords": [
+      "ダッチオーブン"
+    ],
+    "price_candidates": [],
+    "period_candidates": [
+      "1泊2日",
+      "2泊3日",
+      "3泊4日",
+      "4泊5日",
+      "5泊6日",
+      "6泊7日",
+      "7泊8日",
+      "8泊9日"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "power_station",
+    "title": "その他 ポータブル電源レンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/5/21/",
+    "matched_keywords": [
+      "ポータブル電源"
+    ],
+    "price_candidates": [],
+    "period_candidates": [
+      "1泊2日",
+      "2泊3日",
+      "3泊4日",
+      "4泊5日",
+      "5泊6日",
+      "6泊7日",
+      "7泊8日",
+      "8泊9日"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "title": "montbell/モンベル/ステラリッジ テント6型のレンタル｜そらのした",
+    "url": "https://www.soranoshita.net/_item/0162/",
+    "matched_keywords": [
+      "テント"
+    ],
+    "price_candidates": [
+      "¥12,480",
+      "¥13,980",
+      "¥14,480",
+      "¥15,480",
+      "¥16,480",
+      "¥17,480",
+      "¥18,480",
+      "¥19,480",
+      "¥2,000"
+    ],
+    "period_candidates": [
+      "1泊2日",
+      "2泊3日",
+      "3泊4日",
+      "4泊5日",
+      "5泊6日",
+      "6泊7日",
+      "7泊8日",
+      "8泊9日"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "power_station",
+    "title": "Jackery/ジャクリ/ポータブル電源 1000 New V2 1024Whのレンタル｜そらのした",
+    "url": "https://www.soranoshita.net/_item/0011/",
+    "matched_keywords": [
+      "ポータブル電源"
+    ],
+    "price_candidates": [
+      "¥8,000",
+      "¥9,000",
+      "¥10,000",
+      "¥11,000",
+      "¥12,000",
+      "¥13,000",
+      "¥14,000",
+      "¥15,000",
+      "¥2,000"
+    ],
+    "period_candidates": [
+      "1泊2日",
+      "2泊3日",
+      "3泊4日",
+      "4泊5日",
+      "5泊6日",
+      "6泊7日",
+      "7泊8日",
+      "8泊9日"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "title": "【初心者におすすめ】キャンプテントの選び方と種類  |  そらのしたスタイル",
+    "url": "https://www.soranoshita.net/blog/post-8106/",
+    "matched_keywords": [
+      "テント"
+    ],
+    "price_candidates": [],
+    "period_candidates": [],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_bag",
+    "title": "寝袋（シュラフ）の選び方【温度帯・大きさ・重さ】  |  そらのしたスタイル",
+    "url": "https://www.soranoshita.net/blog/post-1559/",
+    "matched_keywords": [
+      "寝袋"
+    ],
+    "price_candidates": [],
+    "period_candidates": [],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "title": "テントにマットは必要?【テントマットは持って行こう】  |  そらのしたスタイル",
+    "url": "https://www.soranoshita.net/blog/tent-sheets/",
+    "matched_keywords": [
+      "テント"
+    ],
+    "price_candidates": [],
+    "period_candidates": [],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "title": "テント 山岳テントレンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/1/1/",
+    "matched_keywords": [
+      "テント"
+    ],
+    "price_candidates": [],
+    "period_candidates": [
+      "1泊2日",
+      "2泊3日",
+      "3泊4日",
+      "4泊5日",
+      "5泊6日",
+      "6泊7日",
+      "7泊8日",
+      "8泊9日"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "title": "テント テントアイテムレンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/1/8/",
+    "matched_keywords": [
+      "テント"
+    ],
+    "price_candidates": [],
+    "period_candidates": [
+      "1泊2日",
+      "2泊3日",
+      "3泊4日",
+      "4泊5日",
+      "5泊6日",
+      "6泊7日",
+      "7泊8日",
+      "8泊9日"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_bag",
+    "title": "寝袋（シュラフ） オールシーズンシュラフ（冬用寝袋）レンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/2/1/",
+    "matched_keywords": [
+      "寝袋",
+      "シュラフ"
+    ],
+    "price_candidates": [],
+    "period_candidates": [
+      "1泊2日",
+      "2泊3日",
+      "3泊4日",
+      "4泊5日",
+      "5泊6日",
+      "6泊7日",
+      "7泊8日",
+      "8泊9日"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_bag",
+    "title": "寝袋（シュラフ） ３シーズンシュラフ（春秋用寝袋）レンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/2/2/",
+    "matched_keywords": [
+      "寝袋",
+      "シュラフ"
+    ],
+    "price_candidates": [],
+    "period_candidates": [
+      "1泊2日",
+      "2泊3日",
+      "3泊4日",
+      "4泊5日",
+      "5泊6日",
+      "6泊7日",
+      "7泊8日",
+      "8泊9日"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_bag",
+    "title": "寝袋（シュラフ） 夏用シュラフ（夏用寝袋）レンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/2/3/",
+    "matched_keywords": [
+      "寝袋",
+      "シュラフ"
+    ],
+    "price_candidates": [],
+    "period_candidates": [
+      "1泊2日",
+      "2泊3日",
+      "3泊4日",
+      "4泊5日",
+      "5泊6日",
+      "6泊7日",
+      "7泊8日",
+      "8泊9日"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_bag",
+    "title": "寝袋（シュラフ） シュラフカバーレンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/2/6/",
+    "matched_keywords": [
+      "シュラフ"
+    ],
+    "price_candidates": [],
+    "period_candidates": [],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "title": "防寒着（ダウン） テントシューズレンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/12/6/",
+    "matched_keywords": [
+      "テント"
+    ],
+    "price_candidates": [],
+    "period_candidates": [],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "cooler",
+    "title": "キッチン・テーブル クーラーボックスレンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/5/5/",
+    "matched_keywords": [
+      "クーラーボックス"
+    ],
+    "price_candidates": [],
+    "period_candidates": [
+      "1泊2日",
+      "2泊3日",
+      "3泊4日",
+      "4泊5日",
+      "5泊6日",
+      "6泊7日",
+      "7泊8日",
+      "8泊9日"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "title": "マンスリーレンタル テントマンスリーレンタルレンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/7500/1/",
+    "matched_keywords": [
+      "テント"
+    ],
+    "price_candidates": [],
+    "period_candidates": [
+      "30日間",
+      "60日間",
+      "90日間",
+      "120日間"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_bag",
+    "title": "マンスリーレンタル シュラフ（寝袋）マンスリーレンタルレンタル商品一覧｜キャンプ用品｜そらのした",
+    "url": "https://www.soranoshita.net/camp/rental-list/7500/4/",
+    "matched_keywords": [
+      "寝袋",
+      "シュラフ"
+    ],
+    "price_candidates": [],
+    "period_candidates": [
+      "30日間",
+      "60日間",
+      "90日間",
+      "120日間"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "title": "ARAI TENT/アライテント レンタル一覧｜アウトドアギアレンタルそらのした",
+    "url": "https://www.soranoshita.net/sp/maker/maker_53.html",
+    "matched_keywords": [
+      "テント"
+    ],
+    "price_candidates": [],
+    "period_candidates": [
+      "1泊2日",
+      "2泊3日",
+      "3泊4日",
+      "4泊5日",
+      "5泊6日",
+      "6泊7日",
+      "7泊8日",
+      "8泊9日"
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "title": "テント乾燥サービス｜テントクリーニングサービス by そらのした",
+    "url": "https://www.soranoshita.net/tent-cleaning/dry/",
+    "matched_keywords": [
+      "テント"
+    ],
+    "price_candidates": [],
+    "period_candidates": [],
+    "status": "success"
   }
 ]
