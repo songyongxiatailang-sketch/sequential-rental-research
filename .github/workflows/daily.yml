@@ -28,7 +28,7 @@ jobs:
         run: python scripts/collect.py
         
       - name: Compact data for AI
-       run: python scripts/compact.py
+        run: python scripts/compact.py
       
       - name: Save results
         run: |
