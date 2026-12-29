@@ -1,0 +1,542 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/sequential-rental-market-advantage-v0.1.schema.json",
+  "title": "Sequential Rental Market Advantage Research Schema",
+  "description": "Minimal factual data schema for examining where sequential-use P2P rental may have a competitive advantage. It does not calculate or judge market attractiveness.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "records"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.1"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/record"
+      }
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "url",
+        "collected_at",
+        "evidence_type"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "collected_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "published_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "evidence_type": {
+          "type": "string",
+          "enum": [
+            "official",
+            "business_claim",
+            "survey",
+            "research",
+            "user_generated",
+            "other"
+          ]
+        },
+        "raw_excerpt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "money": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "amount",
+        "currency",
+        "basis"
+      ],
+      "properties": {
+        "amount": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "currency": {
+          "type": "string",
+          "default": "JPY"
+        },
+        "basis": {
+          "type": "string",
+          "description": "Price basis exactly as observed, e.g. per night, 3 days, per use."
+        },
+        "tax_included": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "raw_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "product": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "product_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "brand": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "model_number": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "category": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "subcategory": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "product_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_id",
+        "record_type",
+        "source",
+        "data"
+      ],
+      "properties": {
+        "record_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "record_type": {
+          "type": "string",
+          "enum": [
+            "rental_offer",
+            "demand_observation",
+            "owner_supply_observation",
+            "asset_operation"
+          ]
+        },
+        "market": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Market/use-case label; not a viability judgment."
+        },
+        "geography": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "product": {
+          "$ref": "#/$defs/product"
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        },
+        "data": {
+          "type": "object"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "record_type": {
+                "const": "rental_offer"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "operator_name",
+                  "rental_period_text"
+                ],
+                "properties": {
+                  "operator_name": {
+                    "type": "string"
+                  },
+                  "listing_url": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "format": "uri"
+                  },
+                  "rental_period_text": {
+                    "type": "string"
+                  },
+                  "rental_period_days": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "exclusiveMinimum": 0
+                  },
+                  "rental_price": {
+                    "$ref": "#/$defs/money"
+                  },
+                  "shipping_fee": {
+                    "$ref": "#/$defs/money"
+                  },
+                  "return_shipping_fee": {
+                    "$ref": "#/$defs/money"
+                  },
+                  "insurance_or_compensation_fee": {
+                    "$ref": "#/$defs/money"
+                  },
+                  "deposit": {
+                    "$ref": "#/$defs/money"
+                  },
+                  "minimum_rental_period": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "availability_text": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "availability_checked_at": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "format": "date-time"
+                  },
+                  "handover_method": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "included_items": {
+                    "type": [
+                      "array",
+                      "null"
+                    ],
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "damage_and_cancellation_terms": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "record_type": {
+                "const": "demand_observation"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "use_case"
+                ],
+                "properties": {
+                  "use_case": {
+                    "type": "string"
+                  },
+                  "desired_use_period": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "season_or_month": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "usage_frequency": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "geographic_scope": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "sample_size": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "population": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "survey_or_observation_method": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "raw_result": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "record_type": {
+                "const": "owner_supply_observation"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "ownership_status"
+                ],
+                "properties": {
+                  "ownership_status": {
+                    "type": "string",
+                    "enum": [
+                      "owned",
+                      "not_owned",
+                      "unknown",
+                      "aggregate_statistic"
+                    ]
+                  },
+                  "idle_period": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "available_lending_period": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "lending_experience": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "lending_intention": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "desired_compensation": {
+                    "$ref": "#/$defs/money"
+                  },
+                  "concerns": {
+                    "type": [
+                      "array",
+                      "null"
+                    ],
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "sample_size": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "population": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "survey_method": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "record_type": {
+                "const": "asset_operation"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "data": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "durability_or_service_life": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "storage_requirement": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "transport_requirement": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "cleaning_requirement": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "inspection_requirement": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "maintenance_requirement": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "damage_or_loss_information": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "handover_and_return_process": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "source_defined_constraints": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
