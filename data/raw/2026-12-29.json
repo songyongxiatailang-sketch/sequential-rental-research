@@ -1,0 +1,21 @@
+[
+  {
+    "name": "Rentio",
+    "url": "https://www.rentio.jp/",
+    "title": "Rentio(レンティオ) - カメラ・家電をレンタルや月額サブスクで",
+    "status": 200,
+    "collected_at": "2026-12-29T12:39:51.845583+00:00"
+  },
+  {
+    "name": "SUUTA",
+    "url": "https://suuta.jp/",
+    "error": "HTTPSConnectionPool(host='suuta.jp', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='suuta.jp', port=443) at 0x7f9e8ffdd400>, 'Connection to suuta.jp timed out. (connect timeout=20)'))"
+  },
+  {
+    "name": "Alice.style",
+    "url": "https://www.alice.style/",
+    "title": "アリススタイル｜人気の家電・高級家電をサブスクでレンタル！買うよりも安くてお得、初月無料でお試し！",
+    "status": 200,
+    "collected_at": "2026-12-29T12:40:12.735064+00:00"
+  }
+]
