@@ -12,31 +12,39 @@ from bs4 import BeautifulSoup
 CONFIG = Path("config/products.json")
 OUTPUT = Path("data/raw")
 
-SOURCES = [
-    {
-        "name": "Rentio",
-        "url": "https://www.rentio.jp/t/genre/camp-outdoor"
-    },
-    {
-        "name": "そらのした",
-        "url": "https://www.soranoshita.net/camp/"
-    }
-]
+BASE_URL = "https://www.soranoshita.net"
+CATEGORY_URL = BASE_URL + "/camp/"
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; RentalResearchBot/1.0)"
 }
 
 TIMEOUT = 20
-MAX_LINKS_PER_SOURCE = 30
+MAX_CATEGORY_PAGES = 30
+MAX_PRODUCTS = 200
 
-PRICE_PATTERN = re.compile(
-    r"(?:¥|￥)\s?[\d,]+|[\d,]+\s?円"
-)
+# そらのしたのカテゴリー名と自社カテゴリーの対応
+SITE_ALIASES = {
+    "tent": ["キャンプテント", "ツーリングテント", "山岳テント"],
+    "tarp": ["タープ"],
+    "table": ["テーブル"],
+    "chair": ["キャンプチェア", "チェア", "椅子"],
+    "cooler": ["クーラーボックス"],
+    "lantern": ["ランタン", "ライト"],
+    "cart": ["キャリーカート"],
+    "sleeping_mat": ["寝袋マット", "テントマット", "マット"],
+    "cot": ["コット"],
+    "sleeping_bag": ["寝袋", "シュラフ"],
+    "power_station": ["ポータブル電源"],
+    "cooking": ["ダッチオーブン", "クッカー", "バーナー"],
+    "bbq_fire": ["焚火台", "焚き火台"],
+    "hammock": ["ハンモック"],
+    "sunshade": ["サンシェード"],
+    "heating": ["ヒーター"]
+}
 
-PERIOD_PATTERN = re.compile(
-    r"\d+\s?泊\s?\d+\s?日|\d+\s?日間|\d+\s?週間"
-)
+PERIOD_RE = re.compile(r"^\d+泊\d+日$")
+PRICE_RE = re.compile(r"^[\d,]+$")
 
 
 def load_config():
@@ -54,129 +62,171 @@ def fetch(session, url):
     return response.text
 
 
-def extract_page(session, source, category, keywords, url):
+def normalize_url(url):
+    parsed = urlparse(url)
+    return parsed.scheme + "://" + parsed.netloc + parsed.path
+
+
+def discover_categories(session):
+    html = fetch(session, CATEGORY_URL)
+    soup = BeautifulSoup(html, "html.parser")
+
+    found = {}
+
+    for a in soup.find_all("a", href=True):
+        url = urljoin(CATEGORY_URL, a["href"])
+        label = a.get_text(" ", strip=True)
+
+        if "/camp/rental-list/" not in url:
+            continue
+
+        if urlparse(url).netloc != urlparse(BASE_URL).netloc:
+            continue
+
+        for category, aliases in SITE_ALIASES.items():
+            if any(alias in label for alias in aliases):
+                found.setdefault(category, set()).add(
+                    normalize_url(url)
+                )
+
+    return found
+
+
+def discover_products(session, category, category_urls):
+    products = {}
+
+    for category_url in category_urls:
+        try:
+            html = fetch(session, category_url)
+            soup = BeautifulSoup(html, "html.parser")
+
+            for a in soup.select('a[href*="/_item/"]'):
+                url = normalize_url(
+                    urljoin(category_url, a["href"])
+                )
+
+                if urlparse(url).netloc != urlparse(BASE_URL).netloc:
+                    continue
+
+                products[url] = {
+                    "category": category,
+                    "url": url
+                }
+
+            time.sleep(1.5)
+
+        except Exception as e:
+            print("Category error:", category_url, str(e))
+
+    return list(products.values())
+
+
+def extract_prices(soup):
+    lines = soup.get_text("\n", strip=True).splitlines()
+    lines = [line.strip() for line in lines if line.strip()]
+
+    prices = []
+
+    for i, line in enumerate(lines):
+        period = line.replace(" ", "")
+
+        if not PERIOD_RE.fullmatch(period):
+            continue
+
+        price = None
+
+        # 期間表示の直後にある税込価格を探す
+        for candidate in lines[i + 1:i + 5]:
+            if PRICE_RE.fullmatch(candidate):
+                price = int(candidate.replace(",", ""))
+                break
+
+            # 次の期間に達したら探索終了
+            if PERIOD_RE.fullmatch(candidate.replace(" ", "")):
+                break
+
+        if price is not None:
+            prices.append({
+                "period": period,
+                "price_incl_tax": price
+            })
+
+    return prices
+
+
+def extract_product(session, item):
     try:
-        html = fetch(session, url)
+        html = fetch(session, item["url"])
         soup = BeautifulSoup(html, "html.parser")
 
+        title_tag = soup.find("h1")
         title = (
-            soup.title.get_text(strip=True)
-            if soup.title else ""
+            title_tag.get_text(" ", strip=True)
+            if title_tag else ""
         )
 
-        text = soup.get_text(" ", strip=True)
-
-        matched = [
-            word for word in keywords
-            if word.lower() in text.lower()
-        ]
-
-        prices = list(dict.fromkeys(
-            PRICE_PATTERN.findall(text)
-        ))
-
-        periods = list(dict.fromkeys(
-            PERIOD_PATTERN.findall(text)
-        ))
+        prices = extract_prices(soup)
 
         return {
-            "source": source,
-            "category": category,
-            "title": title,
-            "url": url,
-            "matched_keywords": matched,
-            "price_candidates": prices[:20],
-            "period_candidates": periods[:20],
-            "status": "success"
+            "source": "そらのした",
+            "category": item["category"],
+            "product_name": title,
+            "url": item["url"],
+            "rental_prices": prices,
+            "status": "success" if title else "needs_verification"
         }
 
     except Exception as e:
         return {
-            "source": source,
-            "category": category,
-            "url": url,
+            "source": "そらのした",
+            "category": item["category"],
+            "url": item["url"],
             "status": "error",
             "error": str(e)
         }
-
-
-def collect_source(session, source, categories):
-    results = []
-
-    try:
-        html = fetch(session, source["url"])
-        soup = BeautifulSoup(html, "html.parser")
-
-        links = []
-
-        for a in soup.find_all("a", href=True):
-            href = urljoin(source["url"], a["href"])
-
-            if urlparse(href).netloc != urlparse(source["url"]).netloc:
-                continue
-
-            label = a.get_text(" ", strip=True)
-
-            if a.find("img", alt=True):
-                label += " " + a.find("img")["alt"]
-
-            label += " " + href
-
-            for category in categories:
-                matched = [
-                    word for word in category["keywords"]
-                    if word.lower() in label.lower()
-                ]
-
-                if matched:
-                    links.append({
-                        "category": category["category"],
-                        "keywords": matched,
-                        "url": href
-                    })
-
-        # 同じURLの重複を除外
-        unique = {}
-        for item in links:
-            key = (item["category"], item["url"])
-            unique[key] = item
-
-        for item in list(unique.values())[:MAX_LINKS_PER_SOURCE]:
-            result = extract_page(
-                session,
-                source["name"],
-                item["category"],
-                item["keywords"],
-                item["url"]
-            )
-            results.append(result)
-            time.sleep(1)
-
-        return results
-
-    except Exception as e:
-        return [{
-            "source": source["name"],
-            "url": source["url"],
-            "status": "error",
-            "error": str(e)
-        }]
 
 
 def main():
     categories = load_config()
     session = requests.Session()
 
+    print("Discovering category pages...")
+    category_pages = discover_categories(session)
+
     results = []
+    seen_urls = set()
 
-    for source in SOURCES:
-        print("Collecting:", source["name"])
+    for config in categories:
+        category = config["category"]
+        urls = category_pages.get(category, set())
 
-        results.extend(
-            collect_source(session, source, categories)
+        print(
+            "Category:", category,
+            "Pages:", len(urls)
         )
 
-        time.sleep(2)
+        products = discover_products(
+            session,
+            category,
+            sorted(urls)[:MAX_CATEGORY_PAGES]
+        )
+
+        for item in products:
+            if item["url"] in seen_urls:
+                continue
+
+            seen_urls.add(item["url"])
+
+            if len(seen_urls) > MAX_PRODUCTS:
+                break
+
+            print("Product:", item["url"])
+
+            results.append(
+                extract_product(session, item)
+            )
+
+            time.sleep(1.5)
 
     OUTPUT.mkdir(parents=True, exist_ok=True)
 
@@ -196,7 +246,11 @@ def main():
     )
 
     print("Saved:", output_file)
-    print("Records:", len(results))
+    print("Products:", len(results))
+    print(
+        "With prices:",
+        sum(bool(x.get("rental_prices")) for x in results)
+    )
 
 
 if __name__ == "__main__":
