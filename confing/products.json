@@ -1,0 +1,84 @@
+これをどうするべき
+
+[
+  {
+    "category": "tent",
+    "keywords": ["テント", "ドームテント", "ファミリーテント", "ソロテント"],
+    "priority": "high"
+  },
+  {
+    "category": "tarp",
+    "keywords": ["タープ", "ヘキサタープ", "スクリーンタープ"],
+    "priority": "high"
+  },
+  {
+    "category": "table",
+    "keywords": ["キャンプテーブル", "アウトドアテーブル"],
+    "priority": "high"
+  },
+  {
+    "category": "chair",
+    "keywords": ["キャンプチェア", "アウトドアチェア"],
+    "priority": "high"
+  },
+  {
+    "category": "cooler",
+    "keywords": ["クーラーボックス", "クーラーバッグ"],
+    "priority": "high"
+  },
+  {
+    "category": "lantern",
+    "keywords": ["LEDランタン", "キャンプランタン", "LEDライト"],
+    "priority": "high"
+  },
+  {
+    "category": "cart",
+    "keywords": ["キャリーカート", "アウトドアワゴン"],
+    "priority": "medium"
+  },
+  {
+    "category": "sleeping_mat",
+    "keywords": ["キャンプマット", "寝袋マット", "インフレーターマット"],
+    "priority": "medium"
+  },
+  {
+    "category": "cot",
+    "keywords": ["コット", "キャンプベッド"],
+    "priority": "medium"
+  },
+  {
+    "category": "sleeping_bag",
+    "keywords": ["寝袋", "シュラフ"],
+    "priority": "medium"
+  },
+  {
+    "category": "power_station",
+    "keywords": ["ポータブル電源"],
+    "priority": "medium"
+  },
+  {
+    "category": "cooking",
+    "keywords": ["キャンプクッカー", "調理器具", "ダッチオーブン"],
+    "priority": "low"
+  },
+  {
+    "category": "bbq_fire",
+    "keywords": ["BBQグリル", "焚き火台", "バーベキューコンロ"],
+    "priority": "low"
+  },
+  {
+    "category": "hammock",
+    "keywords": ["ハンモック", "ハンモックチェア"],
+    "priority": "medium"
+  },
+  {
+    "category": "sunshade",
+    "keywords": ["サンシェード", "日除けテント"],
+    "priority": "medium"
+  },
+  {
+    "category": "heating",
+    "keywords": ["キャンプ用暖房器具"],
+    "priority": "low"
+  }
+]
