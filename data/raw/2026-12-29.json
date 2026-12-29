@@ -1,600 +1,8202 @@
 [
   {
-    "source": "Rentio",
-    "url": "https://www.rentio.jp/t/genre/camp-outdoor",
-    "status": "error",
-    "error": "405 Client Error: Not Allowed for url: https://www.rentio.jp/t/genre/camp-outdoor"
-  },
-  {
     "source": "そらのした",
     "category": "tent",
-    "title": "テント キャンプテントレンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/1/3/",
-    "matched_keywords": [
-      "テント"
-    ],
-    "price_candidates": [],
-    "period_candidates": [
-      "1泊2日",
-      "2泊3日",
-      "3泊4日",
-      "4泊5日",
-      "5泊6日",
-      "6泊7日",
-      "7泊8日",
-      "8泊9日"
-    ],
-    "status": "success"
-  },
-  {
-    "source": "そらのした",
-    "category": "sleeping_bag",
-    "title": "寝袋（シュラフ）レンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/2/",
-    "matched_keywords": [
-      "寝袋"
-    ],
-    "price_candidates": [],
-    "period_candidates": [
-      "1泊2日",
-      "2泊3日",
-      "3泊4日",
-      "4泊5日",
-      "5泊6日",
-      "6泊7日",
-      "7泊8日",
-      "8泊9日"
-    ],
-    "status": "success"
-  },
-  {
-    "source": "そらのした",
-    "category": "sleeping_mat",
-    "title": "寝袋（シュラフ） マットレンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/2/4/",
-    "matched_keywords": [
-      "寝袋マット"
-    ],
-    "price_candidates": [],
-    "period_candidates": [
-      "1泊2日",
-      "2泊3日",
-      "3泊4日",
-      "4泊5日",
-      "5泊6日",
-      "6泊7日",
-      "7泊8日",
-      "8泊9日"
-    ],
-    "status": "success"
-  },
-  {
-    "source": "そらのした",
-    "category": "sleeping_bag",
-    "title": "寝袋（シュラフ） マットレンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/2/4/",
-    "matched_keywords": [
-      "寝袋"
-    ],
-    "price_candidates": [],
-    "period_candidates": [
-      "1泊2日",
-      "2泊3日",
-      "3泊4日",
-      "4泊5日",
-      "5泊6日",
-      "6泊7日",
-      "7泊8日",
-      "8泊9日"
+    "product_name": "ステラリッジ テント6型のレンタル",
+    "url": "https://www.soranoshita.net/_item/0162/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 13728
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 15378
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 15928
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 17028
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 18128
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 19228
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 20328
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 21428
+      }
     ],
     "status": "success"
   },
   {
     "source": "そらのした",
     "category": "tent",
-    "title": "テント ツーリングテントレンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/1/2/",
-    "matched_keywords": [
-      "テント"
+    "product_name": "カミナドーム4のレンタル",
+    "url": "https://www.soranoshita.net/_item/0728/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 14278
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 15378
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 15928
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 16478
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 17028
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 17578
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 18128
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 18678
+      }
     ],
-    "price_candidates": [],
-    "period_candidates": [
-      "1泊2日",
-      "2泊3日",
-      "3泊4日",
-      "4泊5日",
-      "5泊6日",
-      "6泊7日",
-      "7泊8日",
-      "8泊9日"
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "ステラリッジ テント4型のレンタル",
+    "url": "https://www.soranoshita.net/_item/0001/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 10208
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 11198
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 11748
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 12298
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 12848
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 13398
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 13948
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 14498
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "エアライズ3のレンタル",
+    "url": "https://www.soranoshita.net/_item/0722/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 9548
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 10648
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 11198
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 11748
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 12298
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 12848
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 13398
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 13948
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "アクセス3のレンタル",
+    "url": "https://www.soranoshita.net/_item/0137/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 12628
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 13728
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 14278
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 14828
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 15378
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 15928
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 16478
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 17028
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "マザハバNXのレンタル",
+    "url": "https://www.soranoshita.net/_item/0363/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 12628
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 13178
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 13728
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 14278
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 14828
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 15378
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 15928
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "ゾイック3のレンタル",
+    "url": "https://www.soranoshita.net/_item/0702/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 12078
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 12628
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 13178
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 13728
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 14278
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 14828
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "ステラリッジ テント3型のレンタル",
+    "url": "https://www.soranoshita.net/_item/0121/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 9548
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 10648
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 11198
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 11748
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 12298
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 12848
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 13398
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 13948
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "アクセス2のレンタル",
+    "url": "https://www.soranoshita.net/_item/0138/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 12628
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 13178
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 13728
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 14278
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 14828
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 15378
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 15928
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "Atom™ OSMO™ 2Pのレンタル",
+    "url": "https://www.soranoshita.net/_item/5924/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 7480
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8580
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 9680
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 10890
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 11880
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 12870
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 13860
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 14850
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "カミナドーム2のレンタル",
+    "url": "https://www.soranoshita.net/_item/0727/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 12078
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 12628
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 13178
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 13728
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 14278
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "ハバハバNXのレンタル",
+    "url": "https://www.soranoshita.net/_item/0440/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 9108
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 10208
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 10758
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 11308
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 11858
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 12408
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 12958
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 13508
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "トレックライズ2のレンタル",
+    "url": "https://www.soranoshita.net/_item/0690/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 12078
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 12628
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 13178
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 13728
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 14278
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "ゾイック2のレンタル",
+    "url": "https://www.soranoshita.net/_item/0701/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 12078
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 12628
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "ルナドーム 2型のレンタル",
+    "url": "https://www.soranoshita.net/_item/0703/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 12078
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 12628
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 13178
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "エアライズ2のレンタル",
+    "url": "https://www.soranoshita.net/_item/0686/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 7678
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 12078
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "ステラリッジ テント2型のレンタル",
+    "url": "https://www.soranoshita.net/_item/0227/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 7678
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 12078
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "Atom™ OSMO™ 1Pのレンタル",
+    "url": "https://www.soranoshita.net/_item/5925/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 6930
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8030
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 9130
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 10230
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 11330
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 12430
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 13530
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 14630
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "カミナドーム1のレンタル",
+    "url": "https://www.soranoshita.net/_item/0107/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 12078
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 12628
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 13178
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 13728
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "トレックライズ１のレンタル",
+    "url": "https://www.soranoshita.net/_item/0689/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 12078
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 12628
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 13178
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "ステラリッジ テント1型のレンタル",
+    "url": "https://www.soranoshita.net/_item/0226/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 6578
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 7678
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 10978
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "エアライズ１のレンタル",
+    "url": "https://www.soranoshita.net/_item/0075/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 6578
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 7678
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 10978
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "Xライズ２のレンタル",
+    "url": "https://www.soranoshita.net/_item/0372/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 12078
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 12628
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 13178
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 13728
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 14278
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "Xライズ１のレンタル",
+    "url": "https://www.soranoshita.net/_item/0373/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 12078
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 12628
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 13178
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "ティピー/ST (グレージュ)のレンタル",
+    "url": "https://www.soranoshita.net/_item/0115/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 8338
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 9438
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 9988
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 10538
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 11088
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 11638
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 12188
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 12738
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "ツーリングドーム/LX+のレンタル",
+    "url": "https://www.soranoshita.net/_item/0004/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 6578
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 7128
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 7678
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 10428
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "クロノスドーム4型のレンタル",
+    "url": "https://www.soranoshita.net/_item/0222/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 8338
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 9438
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 9988
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 10538
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 11088
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 11638
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 12188
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 12738
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "クロノスキャビン 2のレンタル",
+    "url": "https://www.soranoshita.net/_item/0002/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 6578
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 7678
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 10978
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "ムーンライトテント2型のレンタル",
+    "url": "https://www.soranoshita.net/_item/0895/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 7128
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 11528
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "クロノスドーム2型のレンタル",
+    "url": "https://www.soranoshita.net/_item/0003/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 5918
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 6468
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 7018
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 7568
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 8118
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 8668
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 9218
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 9768
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "ツーリングドーム / LXのレンタル",
+    "url": "https://www.soranoshita.net/_item/0290/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 6028
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 6578
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 7128
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 7678
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 9878
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "レラドーム4型のレンタル",
+    "url": "https://www.soranoshita.net/_item/0349/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 7678
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 12078
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "ランドロック アイボリーのレンタル",
+    "url": "https://www.soranoshita.net/_item/0871/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 28578
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 29678
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 30778
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 31878
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 32978
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 34078
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 35178
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 36278
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "ランドロック ノーマルカラーのレンタル",
+    "url": "https://www.soranoshita.net/_item/0608/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 27478
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 28578
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 29678
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 30778
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 31878
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 32978
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 34078
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 35178
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "アメニティドームエルフィールドのレンタル",
+    "url": "https://www.soranoshita.net/_item/0862/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 25278
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 26378
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 27478
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 28578
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 29678
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 30778
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 31878
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 32978
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "カマボコテント2　のレンタル",
+    "url": "https://www.soranoshita.net/_item/0638/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 21978
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 23078
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 24178
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 25278
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 26378
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 27478
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 28578
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 29678
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "エントリー２ルーム エルフィールドのレンタル",
+    "url": "https://www.soranoshita.net/_item/0679/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 19778
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 20878
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 21978
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 23078
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 24178
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 25278
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 26378
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 27478
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "タフスクリーン2ルーム TX/MDXのレンタル",
+    "url": "https://www.soranoshita.net/_item/0006/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 20878
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 21428
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 21978
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 22528
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 23078
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 23628
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 24178
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 24728
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "タフスクリーン2ルームハウス/ＭＤＸ＋のレンタル",
+    "url": "https://www.soranoshita.net/_item/0900/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 19778
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 20878
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 21428
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 21978
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 22528
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 23078
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 23628
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 24178
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "タフ２ルーム DX/3025のレンタル",
+    "url": "https://www.soranoshita.net/_item/0274/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 20878
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 21428
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 21978
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 22528
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 23078
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 23628
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 24178
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 24728
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "タフスクリーン2ルームハウス ノーマルカラーのレンタル",
+    "url": "https://www.soranoshita.net/_item/0842/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 16478
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 17578
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 18128
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 18678
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 19228
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 19778
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 20328
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 20878
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "タフスクリーン２ルームハウス オリーブのレンタル",
+    "url": "https://www.soranoshita.net/_item/0872/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 17578
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 18678
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 19228
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 19778
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 20328
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 20878
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 21428
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 21978
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "ピルツ12のレンタル",
+    "url": "https://www.soranoshita.net/_item/0553/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 16478
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 17578
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 18128
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 18678
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 19228
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 19778
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 20328
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 20878
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "ピルツ9-DXのレンタル",
+    "url": "https://www.soranoshita.net/_item/0549/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 14278
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 15378
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 15928
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 16478
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 17028
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 17578
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 18128
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 18678
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "ドックドーム Pro.6のレンタル",
+    "url": "https://www.soranoshita.net/_item/0855/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 25278
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 26378
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 27478
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 28578
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 29678
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 30778
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 31878
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 32978
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "タフオープン2ルームハウスのレンタル",
+    "url": "https://www.soranoshita.net/_item/0899/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 12078
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 12628
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 13178
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 13728
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 14278
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "タフワイドドーム３００のレンタル",
+    "url": "https://www.soranoshita.net/_item/0088/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 12078
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 13178
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 14278
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "アメニティドームLのレンタル",
+    "url": "https://www.soranoshita.net/_item/0607/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 10758
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 11858
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 12408
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 12958
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 13508
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 14058
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 14608
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 15158
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "アメニティドームMのレンタル",
+    "url": "https://www.soranoshita.net/_item/0005/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 12078
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 12628
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 13178
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "ワイドティピー / 3025（グレージュ）のレンタル",
+    "url": "https://www.soranoshita.net/_item/0092/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 9438
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 10538
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 11638
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 12738
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 13838
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 14938
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 16038
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 17138
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "クロノスキャビン 4型のレンタル",
+    "url": "https://www.soranoshita.net/_item/0556/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 12078
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 12628
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 13178
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "BCクロスドーム/270のレンタル",
+    "url": "https://www.soranoshita.net/_item/0336/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 7678
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 11528
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "ヴォールトのレンタル",
+    "url": "https://www.soranoshita.net/_item/0854/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 12078
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 12628
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 13178
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 13728
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "トンネルシェルター/240のレンタル",
+    "url": "https://www.soranoshita.net/_item/0275/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 20878
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 21428
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 21978
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 22528
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 23078
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 23628
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 24178
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 24728
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "ハビチュード４のレンタル",
+    "url": "https://www.soranoshita.net/_item/0901/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 12078
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 12628
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 13178
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 13728
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 14278
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "ムーンライトテント4型のレンタル",
+    "url": "https://www.soranoshita.net/_item/0896/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 12078
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 12628
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 13178
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 13728
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 14278
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 14828
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "アメニティドームSのレンタル",
+    "url": "https://www.soranoshita.net/_item/0861/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 12078
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 12628
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "ヘキサイーズ 1のレンタル",
+    "url": "https://www.soranoshita.net/_item/0845/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 12078
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 12628
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 13178
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 13728
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 14278
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tent",
+    "product_name": "炎幕のレンタル",
+    "url": "https://www.soranoshita.net/_item/0857/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 7128
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 11528
+      }
     ],
     "status": "success"
   },
   {
     "source": "そらのした",
     "category": "tarp",
-    "title": "テント タープレンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/1/4/",
-    "matched_keywords": [
-      "タープ"
-    ],
-    "price_candidates": [],
-    "period_candidates": [
-      "1泊2日",
-      "2泊3日",
-      "3泊4日",
-      "4泊5日",
-      "5泊6日",
-      "6泊7日",
-      "7泊8日",
-      "8泊9日"
-    ],
-    "status": "success"
-  },
-  {
-    "source": "そらのした",
-    "category": "tent",
-    "title": "テント テントマットレンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/1/5/",
-    "matched_keywords": [
-      "テント"
-    ],
-    "price_candidates": [],
-    "period_candidates": [
-      "1泊2日",
-      "2泊3日",
-      "3泊4日",
-      "4泊5日",
-      "5泊6日",
-      "6泊7日",
-      "7泊8日",
-      "8泊9日"
-    ],
-    "status": "success"
-  },
-  {
-    "source": "そらのした",
-    "category": "cot",
-    "title": "寝袋（シュラフ） コットレンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/2/9/",
-    "matched_keywords": [
-      "コット"
-    ],
-    "price_candidates": [],
-    "period_candidates": [
-      "1泊2日",
-      "2泊3日",
-      "3泊4日",
-      "4泊5日",
-      "5泊6日",
-      "6泊7日",
-      "7泊8日",
-      "8泊9日"
+    "product_name": "HDタープ シールド ヘキサエヴォ Pro.のレンタル",
+    "url": "https://www.soranoshita.net/_item/0864/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 12628
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 13728
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 14828
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 15928
+      }
     ],
     "status": "success"
   },
   {
     "source": "そらのした",
-    "category": "cart",
-    "title": "その他 キャリーカートレンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/5/14/",
-    "matched_keywords": [
-      "キャリーカート"
+    "category": "tarp",
+    "product_name": "メッシュシェルター [4人用]のレンタル",
+    "url": "https://www.soranoshita.net/_item/0856/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 16478
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 17578
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 18678
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 19778
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 20878
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 21978
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 23078
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 24178
+      }
     ],
-    "price_candidates": [],
-    "period_candidates": [
-      "1泊2日",
-      "2泊3日",
-      "3泊4日",
-      "4泊5日",
-      "5泊6日",
-      "6泊7日",
-      "7泊8日",
-      "8泊9日"
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tarp",
+    "product_name": "HDタープ シールド・ヘキサ（L）Proセットのレンタル",
+    "url": "https://www.soranoshita.net/_item/0860/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 7128
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 11528
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 12628
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 13728
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 14828
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tarp",
+    "product_name": "HDタープ シールド・ヘキサ（M）Proセットのレンタル",
+    "url": "https://www.soranoshita.net/_item/0858/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 6578
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 7678
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 12078
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 13178
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 14278
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tarp",
+    "product_name": "HDタープ シールド・レクタ（M）Proセットのレンタル",
+    "url": "https://www.soranoshita.net/_item/0859/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 7678
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 12078
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 13178
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 14278
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 15378
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tarp",
+    "product_name": "ＸＰ ヘキサタープ/ＭＤＸ＋のレンタル",
+    "url": "https://www.soranoshita.net/_item/0105/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 4928
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 5478
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 6028
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 6578
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 7128
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 7678
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 8778
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tarp",
+    "product_name": "ヘキサライト+のレンタル",
+    "url": "https://www.soranoshita.net/_item/0007/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 4378
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 4928
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 5478
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 6028
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 6578
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 7128
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 7678
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 8228
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tarp",
+    "product_name": "XPヘキサタープのレンタル",
+    "url": "https://www.soranoshita.net/_item/0358/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 4378
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 4928
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 5478
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 6028
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 6578
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 7128
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 7678
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 8228
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tarp",
+    "product_name": "XPヘキサタープ/Sのレンタル",
+    "url": "https://www.soranoshita.net/_item/0379/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 3828
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 4378
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 4928
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 5478
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 6028
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 6578
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 7128
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 7678
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tarp",
+    "product_name": "ムササビウイング13ft.TC 焚き火バージョンのレンタル",
+    "url": "https://www.soranoshita.net/_item/0863/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 4378
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 5478
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 6028
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 6578
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 7128
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 7678
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 8778
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tarp",
+    "product_name": "マルチシェード Lのレンタル",
+    "url": "https://www.soranoshita.net/_item/0244/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 13156
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 14256
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 15356
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 16456
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 17556
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 18656
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 19756
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 20856
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tarp",
+    "product_name": "マルチシェード Mのレンタル",
+    "url": "https://www.soranoshita.net/_item/0243/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 9416
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 9966
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 10516
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 11066
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 11616
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 12166
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 12716
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 13266
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tarp",
+    "product_name": "マルチシェード Sのレンタル",
+    "url": "https://www.soranoshita.net/_item/0242/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 7876
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8426
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 8976
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 9526
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 10076
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 10626
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 11176
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 11726
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tarp",
+    "product_name": "ムーンライトスクリーン 4のレンタル",
+    "url": "https://www.soranoshita.net/_item/0152/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 17380
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 18480
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 19580
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 20680
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 21780
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 22880
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 23980
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 25080
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tarp",
+    "product_name": "パーティーシェードＤＸ／３００のレンタル",
+    "url": "https://www.soranoshita.net/_item/0604/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 6578
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 7128
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 7678
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 10428
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tarp",
+    "product_name": "サイドウォールフォーパーティーシェードDX/300のレンタル",
+    "url": "https://www.soranoshita.net/_item/0717/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1078
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1298
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 1518
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 1738
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 1958
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 2178
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 2398
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 2618
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "tarp",
+    "product_name": "ポップアップ ブラインド Lのレンタル",
+    "url": "https://www.soranoshita.net/_item/0708/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 3828
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 4378
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 4928
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 5478
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 6028
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 6578
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 7128
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 7678
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "ファミリーリビングセットのレンタル",
+    "url": "https://www.soranoshita.net/_item/0354/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 4818
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 5368
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 5918
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 6468
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 7018
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 7568
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 8118
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 8668
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "マルチ フォールディング テーブル ワイドのレンタル",
+    "url": "https://www.soranoshita.net/_item/0288/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 3938
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 4488
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 4928
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 5478
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 6028
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 6578
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 7128
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 7678
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "ナチュラルモザイクロールテーブル/120のレンタル",
+    "url": "https://www.soranoshita.net/_item/0669/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 3278
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3828
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 4378
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4928
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 5478
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 6028
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 6578
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 7128
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "ナチュラルモザイクロールテーブル/90のレンタル",
+    "url": "https://www.soranoshita.net/_item/0590/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 3058
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3608
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 4158
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4708
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 5258
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 5808
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 6358
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 6908
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "ナチュラルモザイクリビングテーブル/90プラスのレンタル",
+    "url": "https://www.soranoshita.net/_item/0201/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3278
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3718
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4048
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4378
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 4708
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 5038
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 5368
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "3FD BBQテーブルのレンタル",
+    "url": "https://www.soranoshita.net/_item/0602/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2948
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3498
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3938
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4268
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4598
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 4928
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 5258
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 5588
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "オールインワンキッチンテーブルのレンタル",
+    "url": "https://www.soranoshita.net/_item/0029/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 3608
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 4158
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 4708
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 5258
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 5808
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 6358
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 6908
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 7458
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "コンパクトアルミテーブルのレンタル",
+    "url": "https://www.soranoshita.net/_item/0235/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1628
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1958
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 2288
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 2618
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 2948
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 3278
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 3608
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 3938
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "アルミロールテーブル(コンパクト) M-3713のレンタル",
+    "url": "https://www.soranoshita.net/_item/0034/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 605
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 825
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 1045
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 1265
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 1485
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 1705
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 1925
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 2145
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "ペグテーブルのレンタル",
+    "url": "https://www.soranoshita.net/_item/0236/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1078
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1188
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 1298
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 1408
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 1518
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 1628
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 1738
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 1848
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "サイドテーブル Mのレンタル",
+    "url": "https://www.soranoshita.net/_item/0178/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 880
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1210
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 1540
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 1870
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 2200
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 2530
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 2860
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 3190
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "サイドテーブル Sのレンタル",
+    "url": "https://www.soranoshita.net/_item/0130/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 770
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1100
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 1430
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 1760
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 2090
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 2420
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 2750
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 3080
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "テーブルワン ハードトップ Lのレンタル",
+    "url": "https://www.soranoshita.net/_item/0159/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2750
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3300
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3850
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4400
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4950
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 5500
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 6050
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 6600
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "テーブルワン ハードトップのレンタル",
+    "url": "https://www.soranoshita.net/_item/0158/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2640
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3190
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3740
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4290
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4840
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 5390
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 5940
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 6490
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "テーブルワンのレンタル",
+    "url": "https://www.soranoshita.net/_item/0035/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2420
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2970
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3520
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4070
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4620
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 5170
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 5720
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 6270
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "カフェテーブルのレンタル",
+    "url": "https://www.soranoshita.net/_item/0170/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 3278
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3828
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 4378
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4928
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 5478
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 6028
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 6578
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 7128
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "P-COJオンジャのレンタル",
+    "url": "https://www.soranoshita.net/_item/0928/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 3938
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 4488
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 5038
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 5588
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 6138
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 6688
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 7238
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 7788
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "レギュレーター2バーナーGRID ST-526のレンタル",
+    "url": "https://www.soranoshita.net/_item/0943/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 3828
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 4928
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 6028
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 7128
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 11528
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "JETBOILトレイルクック 1.2Lのレンタル",
+    "url": "https://www.soranoshita.net/_item/0026/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3520
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 4070
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4620
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 5170
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 5720
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 6270
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 6820
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "パワーハウスＬＰツーバーナーのレンタル",
+    "url": "https://www.soranoshita.net/_item/0030/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 3608
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 4158
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 4708
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 5258
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 5808
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 6358
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 6908
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 7458
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "ジェットボイル PCS FLASHのレンタル",
+    "url": "https://www.soranoshita.net/_item/0031/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2948
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3740
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 4290
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4840
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 5390
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 5940
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 6490
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 7040
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "ジェットボイル ZIPのレンタル",
+    "url": "https://www.soranoshita.net/_item/0603/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3520
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 4070
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4620
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 5170
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 5720
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 6270
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 6820
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "エクスプレス・スパイダーストーブⅡのレンタル",
+    "url": "https://www.soranoshita.net/_item/0142/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1815
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2365
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 2695
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3025
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 3355
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 3685
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 4015
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 4345
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "１５３ウルトラバーナーのレンタル",
+    "url": "https://www.soranoshita.net/_item/0032/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1815
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2365
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 2695
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3025
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 3355
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 3685
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 4015
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 4345
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "クールステージツーウェイグリルセットのレンタル",
+    "url": "https://www.soranoshita.net/_item/0199/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 3608
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 4158
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 4488
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4818
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 5148
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 5478
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 5808
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 6138
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "ＡＴＳチタンクッカーＴＹＰＥ３セットのレンタル",
+    "url": "https://www.soranoshita.net/_item/0033/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1815
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2365
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 2695
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3025
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 3355
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 3685
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 4015
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 4345
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "アルパインクッカー ディープ 11+13 セットのレンタル",
+    "url": "https://www.soranoshita.net/_item/0843/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1595
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2145
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 2475
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 2695
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 2915
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 3135
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 3355
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 3575
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "LODGE LOGIC １２インチキャンプオーブンのレンタル",
+    "url": "https://www.soranoshita.net/_item/0041/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2948
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3498
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 4048
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4598
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 5148
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 5698
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 6248
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 6798
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "ステンレスダッチオーブン10インチのレンタル",
+    "url": "https://www.soranoshita.net/_item/0944/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 3608
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 4708
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 5808
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 6908
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 8008
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 9108
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 10208
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 11308
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "５２ＱＴ　エクストリームのレンタル",
+    "url": "https://www.soranoshita.net/_item/0042/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 3498
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 4070
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 4400
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4730
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 5060
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 5390
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 5720
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 6050
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "エクストリームホイールクーラー/50QTのレンタル",
+    "url": "https://www.soranoshita.net/_item/0967/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2948
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3498
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3938
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4268
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4598
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 4928
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 5258
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 5588
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "パーティースタッカーホイール付/50QTのレンタル",
+    "url": "https://www.soranoshita.net/_item/0202/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2948
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3498
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3938
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4268
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4598
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 4928
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 5258
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 5588
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "アルティメイトアイスクーラーII/35Lのレンタル",
+    "url": "https://www.soranoshita.net/_item/0610/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2398
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2838
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3278
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3718
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4048
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 4378
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 4708
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 5038
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "焚火台 Mスターターセットのレンタル",
+    "url": "https://www.soranoshita.net/_item/0589/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 3828
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 4928
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 5478
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 6028
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 6578
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 7128
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 7678
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 8228
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "table",
+    "product_name": "焚火台 Lスターターセットのレンタル",
+    "url": "https://www.soranoshita.net/_item/0870/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 4268
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 5368
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 5918
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 6468
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 7018
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 7568
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 8118
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 8668
+      }
     ],
     "status": "success"
   },
   {
     "source": "そらのした",
     "category": "chair",
-    "title": "その他 チェア（椅子）レンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/5/15/",
-    "matched_keywords": [
-      "キャンプチェア"
-    ],
-    "price_candidates": [],
-    "period_candidates": [
-      "1泊2日",
-      "2泊3日",
-      "3泊4日",
-      "4泊5日",
-      "5泊6日",
-      "6泊7日",
-      "7泊8日",
-      "8泊9日"
-    ],
-    "status": "success"
-  },
-  {
-    "source": "そらのした",
-    "category": "cooler",
-    "title": "キッチン・テーブル クーラーボックスレンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/4/5/",
-    "matched_keywords": [
-      "クーラーボックス"
-    ],
-    "price_candidates": [],
-    "period_candidates": [
-      "1泊2日",
-      "2泊3日",
-      "3泊4日",
-      "4泊5日",
-      "5泊6日",
-      "6泊7日",
-      "7泊8日",
-      "8泊9日"
-    ],
-    "status": "success"
-  },
-  {
-    "source": "そらのした",
-    "category": "cooking",
-    "title": "キッチン・テーブル ダッチオーブンレンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/4/4/",
-    "matched_keywords": [
-      "ダッチオーブン"
-    ],
-    "price_candidates": [],
-    "period_candidates": [
-      "1泊2日",
-      "2泊3日",
-      "3泊4日",
-      "4泊5日",
-      "5泊6日",
-      "6泊7日",
-      "7泊8日",
-      "8泊9日"
+    "product_name": "サンセットチェアのレンタル",
+    "url": "https://www.soranoshita.net/_item/0291/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3278
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3608
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3938
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4268
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 4598
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 4928
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 5258
+      }
     ],
     "status": "success"
   },
   {
     "source": "そらのした",
-    "category": "power_station",
-    "title": "その他 ポータブル電源レンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/5/21/",
-    "matched_keywords": [
-      "ポータブル電源"
-    ],
-    "price_candidates": [],
-    "period_candidates": [
-      "1泊2日",
-      "2泊3日",
-      "3泊4日",
-      "4泊5日",
-      "5泊6日",
-      "6泊7日",
-      "7泊8日",
-      "8泊9日"
-    ],
-    "status": "success"
-  },
-  {
-    "source": "そらのした",
-    "category": "tent",
-    "title": "montbell/モンベル/ステラリッジ テント6型のレンタル｜そらのした",
-    "url": "https://www.soranoshita.net/_item/0162/",
-    "matched_keywords": [
-      "テント"
-    ],
-    "price_candidates": [
-      "¥12,480",
-      "¥13,980",
-      "¥14,480",
-      "¥15,480",
-      "¥16,480",
-      "¥17,480",
-      "¥18,480",
-      "¥19,480",
-      "¥2,000"
-    ],
-    "period_candidates": [
-      "1泊2日",
-      "2泊3日",
-      "3泊4日",
-      "4泊5日",
-      "5泊6日",
-      "6泊7日",
-      "7泊8日",
-      "8泊9日"
+    "category": "chair",
+    "product_name": "チェアツーのレンタル",
+    "url": "https://www.soranoshita.net/_item/0225/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3278
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3608
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3938
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4268
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 4598
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 4928
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 5258
+      }
     ],
     "status": "success"
   },
   {
     "source": "そらのした",
-    "category": "power_station",
-    "title": "Jackery/ジャクリ/ポータブル電源 1000 New V2 1024Whのレンタル｜そらのした",
-    "url": "https://www.soranoshita.net/_item/0011/",
-    "matched_keywords": [
-      "ポータブル電源"
-    ],
-    "price_candidates": [
-      "¥8,000",
-      "¥9,000",
-      "¥10,000",
-      "¥11,000",
-      "¥12,000",
-      "¥13,000",
-      "¥14,000",
-      "¥15,000",
-      "¥2,000"
-    ],
-    "period_candidates": [
-      "1泊2日",
-      "2泊3日",
-      "3泊4日",
-      "4泊5日",
-      "5泊6日",
-      "6泊7日",
-      "7泊8日",
-      "8泊9日"
+    "category": "chair",
+    "product_name": "サバンナチェアのレンタル",
+    "url": "https://www.soranoshita.net/_item/0709/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3278
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3608
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3938
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4268
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 4598
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 4928
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 5258
+      }
     ],
     "status": "success"
   },
   {
     "source": "そらのした",
-    "category": "tent",
-    "title": "【初心者におすすめ】キャンプテントの選び方と種類  |  そらのしたスタイル",
-    "url": "https://www.soranoshita.net/blog/post-8106/",
-    "matched_keywords": [
-      "テント"
+    "category": "chair",
+    "product_name": "チェアワンのレンタル",
+    "url": "https://www.soranoshita.net/_item/0431/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1848
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2288
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3058
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 3388
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 3718
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 4048
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 4378
+      }
     ],
-    "price_candidates": [],
-    "period_candidates": [],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "chair",
+    "product_name": "チェアワンLのレンタル",
+    "url": "https://www.soranoshita.net/_item/0597/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2178
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3058
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3388
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 3718
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 4048
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 4378
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 4708
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "chair",
+    "product_name": "チェアゼロのレンタル",
+    "url": "https://www.soranoshita.net/_item/0676/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2178
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3058
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3388
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 3718
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 4048
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 4378
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 4708
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "chair",
+    "product_name": "チェアワン ミニのレンタル",
+    "url": "https://www.soranoshita.net/_item/0287/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1628
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2178
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3058
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 3388
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 3718
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 4048
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 4378
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "chair",
+    "product_name": "グラウンドチェアのレンタル",
+    "url": "https://www.soranoshita.net/_item/0218/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1848
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2288
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3058
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 3388
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 3718
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 4048
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 4378
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "chair",
+    "product_name": "フェスティバルチェアのレンタル",
+    "url": "https://www.soranoshita.net/_item/0219/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1848
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2288
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3058
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 3388
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 3718
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 4048
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 4378
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "chair",
+    "product_name": "カフェチェアのレンタル",
+    "url": "https://www.soranoshita.net/_item/0237/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3278
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3608
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3938
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4268
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 4598
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 4928
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 5258
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "chair",
+    "product_name": "チェアワン フリース シートウォーマーのレンタル",
+    "url": "https://www.soranoshita.net/_item/5908/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1100
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1430
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 1760
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 2090
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 2310
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 2530
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 2750
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 2970
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "chair",
+    "product_name": "カップホルダー プラスチックのレンタル",
+    "url": "https://www.soranoshita.net/_item/0173/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 330
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 550
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 770
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 990
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 1210
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 1430
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 1650
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 1870
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "chair",
+    "product_name": "パスファインドチェアのレンタル",
+    "url": "https://www.soranoshita.net/_item/0206/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1188
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1408
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 1628
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 1848
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 2068
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 2288
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 2508
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 2728
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "chair",
+    "product_name": "リゾートチェアのレンタル",
+    "url": "https://www.soranoshita.net/_item/0205/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1188
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1408
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 1628
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 1848
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 2068
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 2288
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 2508
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 2728
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "lantern",
+    "product_name": "ノーススター　チューブマントルランタンのレンタル",
+    "url": "https://www.soranoshita.net/_item/0037/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 4730
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 5500
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 5830
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 6160
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 6490
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 6820
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 7150
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 7480
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "lantern",
+    "product_name": "ワンマントルランタンのレンタル",
+    "url": "https://www.soranoshita.net/_item/0038/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 4048
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 4620
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 5060
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 5390
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 5720
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 6050
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 6380
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 6710
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "lantern",
+    "product_name": "２５００ノーススターＬＰガスランタンのレンタル",
+    "url": "https://www.soranoshita.net/_item/0045/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 4400
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 5170
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 5610
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 6050
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 6490
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 6930
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 7370
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 7810
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "lantern",
+    "product_name": "Ｐ－５４１　マイクロランタンのレンタル",
+    "url": "https://www.soranoshita.net/_item/0039/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2948
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3498
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3740
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4180
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4510
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 4840
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 5170
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 5500
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "lantern",
+    "product_name": "クアッドマルチパネルランタンのレンタル",
+    "url": "https://www.soranoshita.net/_item/0513/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2398
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2948
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3388
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3828
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4268
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 4708
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 5148
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 5588
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "lantern",
+    "product_name": "ハンギングEライトのレンタル",
+    "url": "https://www.soranoshita.net/_item/0139/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1100
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1430
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 1760
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 2090
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 2420
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 2750
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 3080
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 3410
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "lantern",
+    "product_name": "トライアゴ LEDランタンのレンタル",
+    "url": "https://www.soranoshita.net/_item/0335/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2398
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2948
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3388
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3828
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4268
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 4708
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 5148
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 5588
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "lantern",
+    "product_name": "CPX6クアッドLEDランタンのレンタル",
+    "url": "https://www.soranoshita.net/_item/0348/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2398
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2948
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3388
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3828
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4268
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 4708
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 5148
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 5588
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "lantern",
+    "product_name": "オービットのレンタル",
+    "url": "https://www.soranoshita.net/_item/0083/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 748
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1188
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 1408
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 1628
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 1848
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 2068
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 2288
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 2508
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "lantern",
+    "product_name": "コンパクトランタンのレンタル",
+    "url": "https://www.soranoshita.net/_item/0442/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 968
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1188
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 1408
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 1628
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 1848
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 2068
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 2288
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 2508
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "lantern",
+    "product_name": "サテライト マルチランプのレンタル",
+    "url": "https://www.soranoshita.net/_item/0098/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2838
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3388
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3828
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4268
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4708
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 5148
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 5588
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 6028
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "lantern",
+    "product_name": "コズモ　グラスのレンタル",
+    "url": "https://www.soranoshita.net/_item/0156/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1628
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1628
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 1628
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 2508
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 2838
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 3168
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 3498
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 3828
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "lantern",
+    "product_name": "コズモ　ソルトウォーターのレンタル",
+    "url": "https://www.soranoshita.net/_item/0157/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1628
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1628
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 1628
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 2508
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 2838
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 3168
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 3498
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 3828
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "lantern",
+    "product_name": "ティカ グリーンのレンタル",
+    "url": "https://www.soranoshita.net/_item/0710/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1628
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1628
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 1628
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 2178
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 2398
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 2618
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 2838
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 3058
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "lantern",
+    "product_name": "ティキナ ブラックのレンタル",
+    "url": "https://www.soranoshita.net/_item/0498/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1298
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1298
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 1298
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 2068
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 2288
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 2508
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 2948
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "lantern",
+    "product_name": "ティキナ ブルーのレンタル",
+    "url": "https://www.soranoshita.net/_item/0499/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1298
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1298
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 1298
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 2068
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 2288
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 2508
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 2948
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "lantern",
+    "product_name": "ティキナ レッドのレンタル",
+    "url": "https://www.soranoshita.net/_item/0505/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1298
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1298
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 1298
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 2068
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 2288
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 2508
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 2948
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "lantern",
+    "product_name": "ティキナ ピンクのレンタル",
+    "url": "https://www.soranoshita.net/_item/0506/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1298
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1298
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 1298
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 2068
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 2288
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 2508
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 2948
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "lantern",
+    "product_name": "パックアウェイ(R)ランタンスタンドのレンタル",
+    "url": "https://www.soranoshita.net/_item/0334/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1628
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1958
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 2398
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 2838
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 3278
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 3718
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 4158
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 4598
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "cart",
+    "product_name": "アウトドアワゴンマックスのレンタル",
+    "url": "https://www.soranoshita.net/_item/0283/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 4488
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 5038
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 5588
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 6138
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 6688
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 7238
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 7788
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 8338
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "cart",
+    "product_name": "アウトドアワゴンのレンタル",
+    "url": "https://www.soranoshita.net/_item/0113/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 4158
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 4708
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 5258
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 5808
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 6358
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 6908
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 7458
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 8008
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "cart",
+    "product_name": "キャリーカートのレンタル",
+    "url": "https://www.soranoshita.net/_item/0203/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 660
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 880
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 1100
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 1320
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 1540
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 1760
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 1980
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 2200
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "フォールディングテントマット/300のレンタル",
+    "url": "https://www.soranoshita.net/_item/0097/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2178
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3168
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3608
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 3718
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 3828
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 3938
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 4048
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "フォールディングテントマット/270のレンタル",
+    "url": "https://www.soranoshita.net/_item/0338/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2178
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3168
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3608
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 3828
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 4048
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 4268
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 4488
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "ヴォールト用 マットシートセットのレンタル",
+    "url": "https://www.soranoshita.net/_item/0897/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2288
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2838
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3388
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3938
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4488
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 5038
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 5588
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 6138
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "テントマット ドーム4用のレンタル",
+    "url": "https://www.soranoshita.net/_item/0435/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1540
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2068
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 2398
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 2948
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 3168
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 3388
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 3608
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "リビングフロアシート/270のレンタル",
+    "url": "https://www.soranoshita.net/_item/0106/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2178
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3168
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3608
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 3828
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 4048
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 4268
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 4488
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "テントグランドシートのレンタル",
+    "url": "https://www.soranoshita.net/_item/0300/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1320
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1760
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 2090
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 2420
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 2750
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 3080
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 3410
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 3740
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "フォームパッド ラージのレンタル",
+    "url": "https://www.soranoshita.net/_item/0906/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1628
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2178
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 2618
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3058
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 3388
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 3718
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 4048
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 4378
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "キャンプパッド 100のレンタル",
+    "url": "https://www.soranoshita.net/_item/0531/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 4400
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 4950
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 5500
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 6050
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 6600
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 7150
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 7700
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 8250
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "キャンプパッド 100 ワイドのレンタル",
+    "url": "https://www.soranoshita.net/_item/0529/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 6050
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 6600
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 7150
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 7700
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 8250
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 8800
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 9350
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 9900
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "モバイルポンプのレンタル",
+    "url": "https://www.soranoshita.net/_item/0312/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1320
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1650
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 1980
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 2310
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 2640
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 2970
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 3300
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 3630
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "エクセロフト エアパッド 180のレンタル",
+    "url": "https://www.soranoshita.net/_item/0398/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 3850
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 4400
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 4950
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 5500
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 6050
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 6600
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 7150
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 7700
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "エクセロフト エアパッド 150のレンタル",
+    "url": "https://www.soranoshita.net/_item/0399/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 3850
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 4400
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 4950
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 5500
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 6050
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 6600
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 7150
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 7700
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "キャンプパッド 38 180のレンタル",
+    "url": "https://www.soranoshita.net/_item/0010/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 3850
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 4400
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 4950
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 5500
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 6050
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 6600
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 7150
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 7700
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "コンフィライトマットレス 180のレンタル",
+    "url": "https://www.soranoshita.net/_item/0015/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1848
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2178
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 2508
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 2948
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 3168
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 3388
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 3608
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "トレイルマットレス Regのレンタル",
+    "url": "https://www.soranoshita.net/_item/0983/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2178
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2618
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 2948
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3168
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 3388
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 3608
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 3828
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 4048
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "トレイルマットレス Midのレンタル",
+    "url": "https://www.soranoshita.net/_item/0982/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2178
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2618
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 2948
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3168
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 3388
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 3608
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 3828
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 4048
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "U.L.サーモエアパッド180のレンタル",
+    "url": "https://www.soranoshita.net/_item/5929/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 3278
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3828
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 4268
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4708
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 5038
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 5368
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 5698
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 6028
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "ピークライトマットレス　180のレンタル",
+    "url": "https://www.soranoshita.net/_item/0118/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1738
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2178
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 2508
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 2728
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 2948
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 3168
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 3388
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 3608
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "U.L.コンフォートシステム エアパッド180のレンタル",
+    "url": "https://www.soranoshita.net/_item/0490/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 3278
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3828
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 4268
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4708
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 5038
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 5368
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 5698
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 6028
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "U.L.コンフォートシステム エアパッド150のレンタル",
+    "url": "https://www.soranoshita.net/_item/0491/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 3278
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3828
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 4268
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4708
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 5038
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 5368
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 5698
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 6028
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "U.L. コンフォートシステム アルパインパッド25 180のレンタル",
+    "url": "https://www.soranoshita.net/_item/0492/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2948
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3498
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3938
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4378
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4598
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 4818
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 5038
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 5258
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "U.L. コンフォートシステム アルパインパッド25 150のレンタル",
+    "url": "https://www.soranoshita.net/_item/0493/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2948
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3498
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3938
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4378
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4598
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 4818
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 5038
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 5258
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "トレイルプロのレンタル",
+    "url": "https://www.soranoshita.net/_item/0093/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 3278
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3938
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 4268
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4488
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4598
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 4708
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 4818
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 4928
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "プロライト プラス（レギュラー）のレンタル",
+    "url": "https://www.soranoshita.net/_item/0636/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2948
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3498
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3938
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4378
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4598
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 4818
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 5038
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 5258
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "プロライト プラス女性用（レギュラー）のレンタル",
+    "url": "https://www.soranoshita.net/_item/0637/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2948
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 3498
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3938
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 4378
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 4598
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 4818
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 5038
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 5258
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "Zライト ソルのレンタル",
+    "url": "https://www.soranoshita.net/_item/0211/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 2398
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 2838
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 3168
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 3388
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 3608
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 3828
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 4048
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 4268
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "Zシールドのレンタル",
+    "url": "https://www.soranoshita.net/_item/0410/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1408
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1738
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 1958
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 2178
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 2398
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 2618
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 2838
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 3058
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_mat",
+    "product_name": "リッジレスト（レギュラー）のレンタル",
+    "url": "https://www.soranoshita.net/_item/0018/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 1408
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 1738
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 1958
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 2178
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 2398
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 2618
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 2838
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 3058
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "cot",
+    "product_name": "フィールド ハンモックのレンタル",
+    "url": "https://www.soranoshita.net/_item/0313/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 7678
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 9878
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 10428
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 10978
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 11528
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "cot",
+    "product_name": "コットワン コンバーチブルのレンタル",
+    "url": "https://www.soranoshita.net/_item/0017/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 5478
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 6578
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 7128
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 7678
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 9878
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "cot",
+    "product_name": "ハイコットのレンタル",
+    "url": "https://www.soranoshita.net/_item/0036/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 5478
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 6578
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 7128
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 7678
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 9328
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 9878
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "cot",
+    "product_name": "ライトコットのレンタル",
+    "url": "https://www.soranoshita.net/_item/0094/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 4928
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 6028
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 6578
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 7128
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 7678
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 9328
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "cot",
+    "product_name": "ドッグコット Lのレンタル",
+    "url": "https://www.soranoshita.net/_item/0966/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 4928
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 6028
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 6578
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 7128
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 7678
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 8778
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 9328
+      }
+    ],
     "status": "success"
   },
   {
     "source": "そらのした",
     "category": "sleeping_bag",
-    "title": "寝袋（シュラフ）の選び方【温度帯・大きさ・重さ】  |  そらのしたスタイル",
-    "url": "https://www.soranoshita.net/blog/post-1559/",
-    "matched_keywords": [
-      "寝袋"
-    ],
-    "price_candidates": [],
-    "period_candidates": [],
-    "status": "success"
-  },
-  {
-    "source": "そらのした",
-    "category": "tent",
-    "title": "テントにマットは必要?【テントマットは持って行こう】  |  そらのしたスタイル",
-    "url": "https://www.soranoshita.net/blog/tent-sheets/",
-    "matched_keywords": [
-      "テント"
-    ],
-    "price_candidates": [],
-    "period_candidates": [],
-    "status": "success"
-  },
-  {
-    "source": "そらのした",
-    "category": "tent",
-    "title": "テント 山岳テントレンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/1/1/",
-    "matched_keywords": [
-      "テント"
-    ],
-    "price_candidates": [],
-    "period_candidates": [
-      "1泊2日",
-      "2泊3日",
-      "3泊4日",
-      "4泊5日",
-      "5泊6日",
-      "6泊7日",
-      "7泊8日",
-      "8泊9日"
-    ],
-    "status": "success"
-  },
-  {
-    "source": "そらのした",
-    "category": "tent",
-    "title": "テント テントアイテムレンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/1/8/",
-    "matched_keywords": [
-      "テント"
-    ],
-    "price_candidates": [],
-    "period_candidates": [
-      "1泊2日",
-      "2泊3日",
-      "3泊4日",
-      "4泊5日",
-      "5泊6日",
-      "6泊7日",
-      "7泊8日",
-      "8泊9日"
+    "product_name": "MOUNTAIN PEAK SLEEPING BAG 700のレンタル",
+    "url": "https://www.soranoshita.net/_item/0981/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 16390
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 17490
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 18040
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 18590
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 19140
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 19690
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 20240
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 20790
+      }
     ],
     "status": "success"
   },
   {
     "source": "そらのした",
     "category": "sleeping_bag",
-    "title": "寝袋（シュラフ） オールシーズンシュラフ（冬用寝袋）レンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/2/1/",
-    "matched_keywords": [
-      "寝袋",
-      "シュラフ"
-    ],
-    "price_candidates": [],
-    "period_candidates": [
-      "1泊2日",
-      "2泊3日",
-      "3泊4日",
-      "4泊5日",
-      "5泊6日",
-      "6泊7日",
-      "7泊8日",
-      "8泊9日"
-    ],
-    "status": "success"
-  },
-  {
-    "source": "そらのした",
-    "category": "sleeping_bag",
-    "title": "寝袋（シュラフ） ３シーズンシュラフ（春秋用寝袋）レンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/2/2/",
-    "matched_keywords": [
-      "寝袋",
-      "シュラフ"
-    ],
-    "price_candidates": [],
-    "period_candidates": [
-      "1泊2日",
-      "2泊3日",
-      "3泊4日",
-      "4泊5日",
-      "5泊6日",
-      "6泊7日",
-      "7泊8日",
-      "8泊9日"
+    "product_name": "LEVEL8 -23 AURORA LIGHT/レベル8 -23オーロラライトのレンタル",
+    "url": "https://www.soranoshita.net/_item/0153/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 8833
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 10043
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 10648
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 11253
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 11858
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 12463
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 13068
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 13673
+      }
     ],
     "status": "success"
   },
   {
     "source": "そらのした",
     "category": "sleeping_bag",
-    "title": "寝袋（シュラフ） 夏用シュラフ（夏用寝袋）レンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/2/3/",
-    "matched_keywords": [
-      "寝袋",
-      "シュラフ"
-    ],
-    "price_candidates": [],
-    "period_candidates": [
-      "1泊2日",
-      "2泊3日",
-      "3泊4日",
-      "4泊5日",
-      "5泊6日",
-      "6泊7日",
-      "7泊8日",
-      "8泊9日"
-    ],
-    "status": "success"
-  },
-  {
-    "source": "そらのした",
-    "category": "sleeping_bag",
-    "title": "寝袋（シュラフ） シュラフカバーレンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/2/6/",
-    "matched_keywords": [
-      "シュラフ"
-    ],
-    "price_candidates": [],
-    "period_candidates": [],
-    "status": "success"
-  },
-  {
-    "source": "そらのした",
-    "category": "tent",
-    "title": "防寒着（ダウン） テントシューズレンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/12/6/",
-    "matched_keywords": [
-      "テント"
-    ],
-    "price_candidates": [],
-    "period_candidates": [],
-    "status": "success"
-  },
-  {
-    "source": "そらのした",
-    "category": "cooler",
-    "title": "キッチン・テーブル クーラーボックスレンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/5/5/",
-    "matched_keywords": [
-      "クーラーボックス"
-    ],
-    "price_candidates": [],
-    "period_candidates": [
-      "1泊2日",
-      "2泊3日",
-      "3泊4日",
-      "4泊5日",
-      "5泊6日",
-      "6泊7日",
-      "7泊8日",
-      "8泊9日"
-    ],
-    "status": "success"
-  },
-  {
-    "source": "そらのした",
-    "category": "tent",
-    "title": "マンスリーレンタル テントマンスリーレンタルレンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/7500/1/",
-    "matched_keywords": [
-      "テント"
-    ],
-    "price_candidates": [],
-    "period_candidates": [
-      "30日間",
-      "60日間",
-      "90日間",
-      "120日間"
+    "product_name": "LEVEL8 -20 UDD BAG/レベル8 -20 UDDバッグのレンタル",
+    "url": "https://www.soranoshita.net/_item/0154/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 9438
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 10043
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 10648
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 11253
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 11858
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 12463
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 13068
+      }
     ],
     "status": "success"
   },
   {
     "source": "そらのした",
     "category": "sleeping_bag",
-    "title": "マンスリーレンタル シュラフ（寝袋）マンスリーレンタルレンタル商品一覧｜キャンプ用品｜そらのした",
-    "url": "https://www.soranoshita.net/camp/rental-list/7500/4/",
-    "matched_keywords": [
-      "寝袋",
-      "シュラフ"
-    ],
-    "price_candidates": [],
-    "period_candidates": [
-      "30日間",
-      "60日間",
-      "90日間",
-      "120日間"
+    "product_name": "シームレス ダウンハガー800 EXP.のレンタル",
+    "url": "https://www.soranoshita.net/_item/0965/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 9438
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 10043
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 10648
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 11253
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 11858
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 12463
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 13068
+      }
     ],
     "status": "success"
   },
   {
     "source": "そらのした",
-    "category": "tent",
-    "title": "ARAI TENT/アライテント レンタル一覧｜アウトドアギアレンタルそらのした",
-    "url": "https://www.soranoshita.net/sp/maker/maker_53.html",
-    "matched_keywords": [
-      "テント"
-    ],
-    "price_candidates": [],
-    "period_candidates": [
-      "1泊2日",
-      "2泊3日",
-      "3泊4日",
-      "4泊5日",
-      "5泊6日",
-      "6泊7日",
-      "7泊8日",
-      "8泊9日"
+    "category": "sleeping_bag",
+    "product_name": "ダウンハガー800 EXP.のレンタル",
+    "url": "https://www.soranoshita.net/_item/0932/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 6930
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8030
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 8580
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 9130
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 9680
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 10230
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 10780
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 11330
+      }
     ],
     "status": "success"
   },
   {
     "source": "そらのした",
-    "category": "tent",
-    "title": "テント乾燥サービス｜テントクリーニングサービス by そらのした",
-    "url": "https://www.soranoshita.net/tent-cleaning/dry/",
-    "matched_keywords": [
-      "テント"
+    "category": "sleeping_bag",
+    "product_name": "エア 1000EXのレンタル",
+    "url": "https://www.soranoshita.net/_item/0446/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 7623
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8833
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 9438
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 10043
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 10648
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 11253
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 11858
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 12463
+      }
     ],
-    "price_candidates": [],
-    "period_candidates": [],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_bag",
+    "product_name": "UDD BAG1000DXのレンタル",
+    "url": "https://www.soranoshita.net/_item/0377/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 7260
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8470
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 9075
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 9680
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 10285
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 10890
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 11495
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 12100
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_bag",
+    "product_name": "AURORA light 900 DXのレンタル",
+    "url": "https://www.soranoshita.net/_item/0009/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8833
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 9438
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 10043
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 10648
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 11253
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 11858
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 12463
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_bag",
+    "product_name": "シームレス ダウンハガー800 Women's #0のレンタル",
+    "url": "https://www.soranoshita.net/_item/0974/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 7018
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 8833
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 9438
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 10043
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 10648
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 11253
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 11858
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_bag",
+    "product_name": "シームレス ダウンハガー800 #0のレンタル",
+    "url": "https://www.soranoshita.net/_item/0964/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 7018
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 8833
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 9438
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 10043
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 10648
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 11253
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 11858
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_bag",
+    "product_name": "エアドライト 860のレンタル",
+    "url": "https://www.soranoshita.net/_item/0128/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 7260
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8470
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 9075
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 9680
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 10285
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 10890
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 11495
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 12100
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_bag",
+    "product_name": "UDD BAG810DXのレンタル",
+    "url": "https://www.soranoshita.net/_item/0350/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 7018
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 8833
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 9438
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 10043
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 10648
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 11253
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 11858
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_bag",
+    "product_name": "AURORA light 750DXのレンタル",
+    "url": "https://www.soranoshita.net/_item/0008/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 7018
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 8833
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 9438
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 10043
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 10648
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 11253
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 11858
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_bag",
+    "product_name": "LEVEL8 -13 AURORA LIGHT/レベル8 -13オーロラライトのレンタル",
+    "url": "https://www.soranoshita.net/_item/0971/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 9438
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 10043
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 10648
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 11253
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 11858
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 12463
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 13068
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_bag",
+    "product_name": "LEVEL8 -10 UDD BAG/レベル8 -10 UDDバッグのレンタル",
+    "url": "https://www.soranoshita.net/_item/0972/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 7623
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 8833
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 9438
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 10043
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 10648
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 11253
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 11858
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 12463
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_bag",
+    "product_name": "エアドライト 670のレンタル",
+    "url": "https://www.soranoshita.net/_item/0127/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 6413
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 7623
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 8833
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 9438
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 10043
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 10648
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 11253
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_bag",
+    "product_name": "エア 630EXのレンタル",
+    "url": "https://www.soranoshita.net/_item/0447/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 6413
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 7623
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 8833
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 9438
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 10043
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 10648
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 11253
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_bag",
+    "product_name": "シームレス ダウンハガー800 Women's #1のレンタル",
+    "url": "https://www.soranoshita.net/_item/0962/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 5929
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 7139
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 7744
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 8349
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 8954
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 9559
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 10164
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 10769
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_bag",
+    "product_name": "シームレス ダウンハガー800 #1のレンタル",
+    "url": "https://www.soranoshita.net/_item/0961/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 5929
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 7139
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 7744
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 8349
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 8954
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 9559
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 10164
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 10769
+      }
+    ],
+    "status": "success"
+  },
+  {
+    "source": "そらのした",
+    "category": "sleeping_bag",
+    "product_name": "30th Anniversary オーロラテックス コンビスリーピングバッグのレンタル",
+    "url": "https://www.soranoshita.net/_item/0136/",
+    "rental_prices": [
+      {
+        "period": "1泊2日",
+        "price_incl_tax": 6413
+      },
+      {
+        "period": "2泊3日",
+        "price_incl_tax": 7623
+      },
+      {
+        "period": "3泊4日",
+        "price_incl_tax": 8228
+      },
+      {
+        "period": "4泊5日",
+        "price_incl_tax": 8833
+      },
+      {
+        "period": "5泊6日",
+        "price_incl_tax": 9438
+      },
+      {
+        "period": "6泊7日",
+        "price_incl_tax": 10043
+      },
+      {
+        "period": "7泊8日",
+        "price_incl_tax": 10648
+      },
+      {
+        "period": "8泊9日",
+        "price_incl_tax": 11253
+      }
+    ],
     "status": "success"
   }
 ]
